@@ -1,1 +1,67 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RED SHADOW</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#080808;color:white;
+ font-family:Arial,sans-serif;padding:22px;
+}
+header{text-align:center;margin:25px 0 35px}
+h1{color:#f22;font-size:32px;letter-spacing:3px}
+.subtitle{color:#888;font-size:12px}
+.card{
+ background:#151515;border:1px solid #5c1515;
+ border-radius:15px;padding:20px;margin-bottom:18px;
+}
+h2{color:#f33;font-size:17px}
+label{display:block;margin:20px 0 8px}
+input[type=range]{width:100%;accent-color:red}
+.value{float:right;color:#f44}
+button{
+ width:100%;padding:15px;background:#c00;
+ border:0;border-radius:10px;color:white;
+ font-weight:bold;font-size:15px;margin-top:12px;
+}
+.status{text-align:center;color:#aaa;font-size:12px}
+</style>
+</head>
+<body>
+<header>
+<h1>RED SHADOW</h1>
+<div class="subtitle">HEADSHOT TRAINING SYSTEM</div>
+</header>
+
+<div class="card">
+<h2>🎯 AIM TRAINING</h2>
+<p>Practice your headshot accuracy</p>
+<label>General Sensitivity <span class="value" id="v1">190</span></label>
+<input type="range" min="0" max="200" value="190"
+oninput="v1.textContent=this.value">
+<label>Red Dot <span class="value" id="v2">185</span></label>
+<input type="range" min="0" max="200" value="185"
+oninput="v2.textContent=this.value">
+<label>2x Scope <span class="value" id="v3">175</span></label>
+<input type="range" min="0" max="200" value="175"
+oninput="v3.textContent=this.value">
+<button onclick="alert('Training settings ready!')">
+SAVE SETTINGS
+</button>
+</div>
+
+<div class="card">
+<h2>🔴 HEADSHOT PRACTICE</h2>
+<p>Use the training interface to practice precision and reaction speed.</p>
+<button onclick="alert('Training mode selected')">
+START TRAINING
+</button>
+</div>
+
+<p class="status">RED SHADOW • VERSION 1.0 • iOS</p>
+</body>
+</html>
+
